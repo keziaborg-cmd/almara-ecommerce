@@ -68,7 +68,7 @@ const SECTIONS: LegalSection[] = [
       { t: "p", text: "A conta é pessoal e intransferível. As ações realizadas por meio dela presumem-se suas, salvo comprovação em contrário." },
       { t: "h3", text: "Exclusão de conta" },
       { t: "p", text: "Você pode excluir sua conta a qualquer momento em Perfil → Excluir conta, com efeito imediato, ou pela página almara.com.br/excluir-conta caso não tenha mais o aplicativo instalado." },
-      { t: "p", text: "A exclusão remove seus dados de conta, o diário, os registros de disposição, as conversas com a Mara e o progresso das jornadas. Informações de pedidos já realizados são mantidas de forma anonimizada pelo prazo exigido pela legislação fiscal, conforme descrito na Política de Privacidade." },
+      { t: "p", text: "A exclusão remove seus dados de conta, o diário, os registros de disposição, as conversas com a Mara, o progresso das jornadas e o que você publicou nos desafios em turma (fotos, legendas, comentários e mensagens). Informações de pedidos já realizados são mantidas de forma anonimizada pelo prazo exigido pela legislação fiscal, conforme descrito na Política de Privacidade." },
       { t: "strong", text: "Excluir a conta não cancela a assinatura, que é gerenciada pela loja de aplicativos. Veja a seção 6." },
     ],
   },
@@ -98,6 +98,20 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       { t: "p", text: "O que você escreve no diário, nos registros de disposição e nas conversas com a Mara pertence a você." },
       { t: "p", text: "Esse conteúdo é armazenado na sua conta, não é lido por pessoas da Almara, não é usado para publicidade e não é compartilhado com terceiros — com a exceção descrita na seção 8 e detalhada na Política de Privacidade." },
+      { t: "p", text: "O que você publica nos desafios em turma (fotos, legendas, comentários e mensagens) é diferente: é visto pelas pessoas daquela turma, como descrito na seção 7-A." },
+    ],
+  },
+  {
+    title: "7-A. Almigos e desafios em turma",
+    blocks: [
+      { t: "p", text: "No Almigos você pode adicionar amigos pelo nome de usuário, criar desafios e clubes com eles, fazer check-ins com foto e legenda, reagir, comentar e conversar com a turma." },
+      { t: "p", text: "O que você publica num desafio ou clube fica visível para as pessoas que participam dele. Só entra numa turma quem é seu almigo ou almigo de alguém que já está nela. A sua atividade no app (por exemplo, quantos pomodoros fez) entra sozinha na classificação e na linha do tempo da turma; o conteúdo do diário, dos registros de disposição e das conversas com a Mara nunca é compartilhado." },
+      { t: "p", text: "Você é responsável pelo que publica. Publique só fotos e textos que sejam seus ou que você tenha direito de usar, e não publique imagens de outras pessoas sem a autorização delas." },
+      { t: "strong", text: "O Almara+ não tolera conteúdo ofensivo ou abusivo. É proibido publicar conteúdo de ódio, discriminação, assédio, ameaça, violência, nudez ou conteúdo sexual, incentivo a autolesão, spam ou qualquer conteúdo ilegal." },
+      { t: "p", text: "Textos com palavras ofensivas são barrados automaticamente. Em qualquer post, comentário ou mensagem você pode ocultar o conteúdo, denunciá-lo ou bloquear quem o publicou. Bloquear esconde o conteúdo nos dois sentidos e desfaz a amizade. Conteúdo denunciado por duas pessoas sai do ar automaticamente." },
+      { t: "p", text: "A equipe da Almara analisa as denúncias em até 24 horas e pode manter o conteúdo fora do ar, devolvê-lo ou suspender a conta de quem o publicou, impedindo novas publicações nos desafios. Para fazer essa análise, a equipe vê o conteúdo denunciado e o nome de quem o publicou." },
+      { t: "p", text: "Quem cria um desafio ou clube, e os moderadores que ela escolher, podem apagar publicações da turma, encerrar o desafio e editar nome, descrição, capa e prêmios. Os prêmios por posição são combinados entre as pessoas da turma; a Almara não os oferece nem garante." },
+      { t: "p", text: "A Mara manda na conversa só mensagens automáticas com números da turma (boas-vindas e um resumo do dia). Ela não lê o que a turma escreve." },
     ],
   },
   {
@@ -117,6 +131,7 @@ const SECTIONS: LegalSection[] = [
       { t: "li", text: "tentar acessar contas, sistemas ou dados de terceiros;" },
       { t: "li", text: "copiar, extrair, redistribuir ou explorar comercialmente o conteúdo das jornadas;" },
       { t: "li", text: "usar a Mara para gerar conteúdo ilegal, ofensivo ou que viole direitos de terceiros;" },
+      { t: "li", text: "publicar nos desafios em turma conteúdo proibido pela seção 7-A ou importunar outras pessoas;" },
       { t: "li", text: "burlar limites de uso, do período de teste ou da assinatura." },
       { t: "p", text: "O descumprimento pode levar à suspensão ou ao encerramento da conta, preservados os direitos do consumidor relativos a valores já pagos." },
     ],
@@ -178,7 +193,7 @@ export default function Page() {
   return (
     <LegalPage
       title={"Termos de Uso do Almara+"}
-      updated={"outubro de 2026"}
+      updated={"novembro de 2026"}
       topo={TOPO}
       intro={INTRO}
       sections={SECTIONS}

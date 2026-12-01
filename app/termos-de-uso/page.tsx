@@ -43,7 +43,7 @@ const SECTIONS: LegalSection[] = [
       { t: "p", text: "Esses documentos são complementares e integram estes Termos. Em caso de divergência entre eles sobre um mesmo assunto, prevalecerá o documento específico sobre a matéria — a Política de Trocas e Devoluções nos temas de troca, devolução e reembolso, e a Política de Privacidade e Cookies nos temas de tratamento de dados pessoais." },
       { t: "p", text: "Em qualquer hipótese, prevalecerá a legislação brasileira sobre qualquer disposição destes Termos ou das políticas relacionadas." },
       { t: "h3", text: "3.2. O que estes Termos não cobrem" },
-      { t: "p", text: "O **aplicativo Almara+** possui **Termos de Uso próprios**, disponibilizados dentro do próprio aplicativo, que regulam funcionalidades como conta, progresso, jornadas, conteúdos e demais recursos ali oferecidos." },
+      { t: "p", text: "O **aplicativo Almara+** possui **Termos de Uso próprios**, disponíveis dentro do aplicativo e em [almara.com.br/almara-mais/termos](/almara-mais/termos), que regulam funcionalidades como conta, progresso, jornadas, conteúdos e demais recursos ali oferecidos." },
       { t: "p", text: "Quando o usuário utilizar uma mesma conta ou vincular a compra realizada na loja virtual a funcionalidades do aplicativo:" },
       { t: "li", text: "a **compra, entrega, troca, devolução e reembolso** dos produtos físicos regem-se por estes Termos e pela Política de Trocas e Devoluções; e" },
       { t: "li", text: "o **uso do aplicativo e de suas funcionalidades** rege-se pelos Termos de Uso do Almara+." },
@@ -211,9 +211,11 @@ const INTRO = [
   "Bem-vindo(a) à Almara.",
   "Estes Termos de Uso regulam o acesso e a utilização do site da **Almara** e a compra dos produtos disponibilizados em nossa loja virtual.",
   "Ao acessar o site, navegar por suas páginas, criar uma conta ou realizar uma compra, você declara estar ciente destes Termos e concorda em respeitá-los, juntamente com os demais documentos indicados na seção 3.",
+  "**Usa o aplicativo Almara+?** Ao criar uma conta ou usar o aplicativo, você também concorda com os [Termos de Uso do Almara+](/almara-mais/termos), que trazem as regras do app, inclusive o que é proibido publicar nos desafios em turma.",
 ];
 
 const RELATED = [
+  { href: "/almara-mais/termos", label: "Termos de Uso do Almara+ (aplicativo)" },
   { href: "/politica-de-trocas-e-devolucoes", label: "Política de Trocas e Devoluções" },
   { href: "/politica-de-privacidade", label: "Política de Privacidade e Cookies" },
   { href: "/suporte", label: "Suporte" },
@@ -223,7 +225,7 @@ export default function Page() {
   return (
     <LegalPage
       title={"Termos de Uso"}
-      updated={"setembro de 2026"}
+      updated={"dezembro de 2026"}
       intro={INTRO}
       sections={SECTIONS}
       related={RELATED}
