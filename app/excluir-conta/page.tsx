@@ -20,7 +20,7 @@ const SECTIONS: LegalSection[] = [
       { t: "li", text: "As conversas com a Mara, inclusive as transcrições das conversas por voz" },
       { t: "li", text: "O progresso das jornadas, o jardim, hábitos e tarefas" },
       { t: "li", text: "Metas, sonhos e as fotos do Quadro dos sonhos" },
-      { t: "li", text: "Seus dados no Almigos" },
+      { t: "li", text: "Seus dados no Almigos e o que você publicou nos desafios em turma (fotos, legendas, comentários e mensagens)" },
       { t: "li", text: "As integrações com Trello e ClickUp (o acesso ao Trello é revogado)" },
       { t: "li", text: "O identificador do aparelho para notificações" },
       { t: "li", text: "Preferências e configurações" },
