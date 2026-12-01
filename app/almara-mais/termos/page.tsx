@@ -108,7 +108,7 @@ const SECTIONS: LegalSection[] = [
       { t: "p", text: "O que você publica num desafio ou clube fica visível para as pessoas que participam dele. Só entra numa turma quem é seu almigo ou almigo de alguém que já está nela. A sua atividade no app (por exemplo, quantos pomodoros fez) entra sozinha na classificação e na linha do tempo da turma; o conteúdo do diário, dos registros de disposição e das conversas com a Mara nunca é compartilhado." },
       { t: "p", text: "Você é responsável pelo que publica. Publique só fotos e textos que sejam seus ou que você tenha direito de usar, e não publique imagens de outras pessoas sem a autorização delas." },
       { t: "strong", text: "O Almara+ não tolera conteúdo ofensivo ou abusivo. É proibido publicar conteúdo de ódio, discriminação, assédio, ameaça, violência, nudez ou conteúdo sexual, incentivo a autolesão, spam ou qualquer conteúdo ilegal." },
-      { t: "p", text: "Textos com palavras ofensivas são barrados automaticamente. Em qualquer post, comentário ou mensagem você pode ocultar o conteúdo, denunciá-lo ou bloquear quem o publicou. Bloquear esconde o conteúdo nos dois sentidos e desfaz a amizade. Conteúdo denunciado por duas pessoas sai do ar automaticamente." },
+      { t: "p", text: "Textos com palavras ofensivas são barrados automaticamente. Você pode ocultar posts e, em qualquer post, comentário ou mensagem, denunciar o conteúdo ou bloquear quem o publicou. Bloquear esconde o conteúdo nos dois sentidos e desfaz a amizade. Conteúdo denunciado por duas pessoas sai do ar automaticamente." },
       { t: "p", text: "A equipe da Almara analisa as denúncias em até 24 horas e pode manter o conteúdo fora do ar, devolvê-lo ou suspender a conta de quem o publicou, impedindo novas publicações nos desafios. Para fazer essa análise, a equipe vê o conteúdo denunciado e o nome de quem o publicou." },
       { t: "p", text: "Quem cria um desafio ou clube, e os moderadores que ela escolher, podem apagar publicações da turma, encerrar o desafio e editar nome, descrição, capa e prêmios. Os prêmios por posição são combinados entre as pessoas da turma; a Almara não os oferece nem garante." },
       { t: "p", text: "A Mara manda na conversa só mensagens automáticas com números da turma (boas-vindas e um resumo do dia). Ela não lê o que a turma escreve." },
@@ -193,7 +193,7 @@ export default function Page() {
   return (
     <LegalPage
       title={"Termos de Uso do Almara+"}
-      updated={"novembro de 2026"}
+      updated={"dezembro de 2026"}
       topo={TOPO}
       intro={INTRO}
       sections={SECTIONS}
