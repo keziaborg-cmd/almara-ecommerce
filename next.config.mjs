@@ -97,6 +97,9 @@ const nextConfig = {
       // Link da bio do Instagram (série "Salve a Lu"). Temporário (307), não 301: o navegador não
       // guarda, então dá pra trocar o destino ou a origem (utm) depois sem mudar o link da bio.
       { source: "/salvealu", destination: "/lu?utm_source=ig-lu&utm_medium=bio", permanent: false },
+      // Link de bio no Instagram (origem ig-nestacidade): vai pro /app, que manda cada aparelho
+      // pra sua loja (ou pra página do Almara+) levando a origem. Temporário (307), como o de cima.
+      { source: "/cidade", destination: "/app?utm_source=ig-nestacidade&utm_medium=bio", permanent: false },
     ];
   },
 };
